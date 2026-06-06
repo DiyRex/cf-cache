@@ -1,0 +1,7 @@
+# Build output
+/bin/
+/dist/
+
+# Editor / OS noise
+*.log
+.DS_Store
